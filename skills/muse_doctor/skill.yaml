@@ -1,0 +1,5 @@
+name: "muse_doctor"
+title: "Muse Doctor"
+description: "Health-check a Muse workspace: scan for leaked secrets, dangerous instructions, broken skill frontmatter, oversized context files, dead links. Read-only, stdlib-only, no network."
+category: "Work and knowledge"
+include_in_prompt: true
