@@ -1,0 +1,5 @@
+name: "muse_skill_manager"
+title: "Muse Skill Manager"
+description: "Muse 技能管理中心：只读盘点已装技能、分类体检、生成可视化面板，清理必须经用户确认。"
+category: "Work and knowledge"
+include_in_prompt: true
